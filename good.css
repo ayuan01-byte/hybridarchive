@@ -1,0 +1,21 @@
+p {
+        color:rgb(58, 118, 228);
+        font-size: 30px;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        text-align: center;
+    }
+    #nice{
+        color: rgb(17, 15, 124);
+        font-size: 20px;
+        background-color: powderblue;
+    }
+    .good{
+        color: rgb(19, 78, 165);
+        font-size: 19px;
+        background-color: rgb(128, 181, 188);
+    }
+    .special{
+        color: orange;
+        font-size: 22px;
+        background-color: lightpink;
+    }
